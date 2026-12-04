@@ -1,0 +1,12 @@
+<idea-plugin>
+    <id>org.example.openide.dotenv</id>
+    <name>Simple DotEnv Loader</name>
+    <vendor>Local</vendor>
+    <description>Loads .env file into Run Configuration before launch.</description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <stepsBeforeRunProvider implementation="org.example.dotenv.DotEnvBeforeRunProvider"/>
+    </extensions>
+</idea-plugin>
